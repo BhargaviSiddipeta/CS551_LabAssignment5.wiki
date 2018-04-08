@@ -41,6 +41,10 @@ CS5551_LabAssignment 5
 ![](https://github.com/shruthipinnamwar/CS5551_1-1_labassignments/blob/master/Documentation/Capture6.PNG)
 ![](https://github.com/shruthipinnamwar/CS5551_1-1_labassignments/blob/master/Documentation/Capture7.PNG)
 
+# Output
+
+## The chat window looks as follows on both user's login window
+
 ![](https://github.com/shruthipinnamwar/CS5551_1-1_labassignments/blob/master/Documentation/WhatsApp%20Image%202018-04-02%20at%207.27.13%20PM.jpeg)
 ![](https://github.com/shruthipinnamwar/CS5551_1-1_labassignments/blob/master/Documentation/WhatsApp%20Image%202018-04-02%20at%207.27.14%20PM%20(1).jpeg)
 ![](https://github.com/shruthipinnamwar/CS5551_1-1_labassignments/blob/master/Documentation/WhatsApp%20Image%202018-04-02%20at%207.27.14%20PM.jpeg)
